@@ -1,0 +1,7 @@
+C:\Users\Lenovo\Documents\Latihan PLane to ticket\bin\Debug\Latihan PLane to ticket.exe.config
+C:\Users\Lenovo\Documents\Latihan PLane to ticket\bin\Debug\Latihan PLane to ticket.exe
+C:\Users\Lenovo\Documents\Latihan PLane to ticket\bin\Debug\Latihan PLane to ticket.pdb
+C:\Users\Lenovo\Documents\Latihan PLane to ticket\obj\Debug\Latihan PLane to ticket.csproj.AssemblyReference.cache
+C:\Users\Lenovo\Documents\Latihan PLane to ticket\obj\Debug\Latihan PLane to ticket.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Documents\Latihan PLane to ticket\obj\Debug\Latihan PLane to ticket.exe
+C:\Users\Lenovo\Documents\Latihan PLane to ticket\obj\Debug\Latihan PLane to ticket.pdb
